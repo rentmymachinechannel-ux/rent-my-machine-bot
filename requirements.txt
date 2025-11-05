@@ -1,0 +1,5 @@
+python-telegram-bot[webhooks]~=21.0
+aiosqlite
+python-dotenv
+fastapi
+uvicorn
